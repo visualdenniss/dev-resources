@@ -22,3 +22,4 @@
 ||https://www.fontpair.co/|Free fonts and font pairings to use for your next design project.|
 ||https://realtimecolors.com|Visualize color palettes and fonts on a real website.|
 ||https://haikei.app|Generate unique SVG design assets.|
+||https://bestjson.com/learn/json-large-numbers|Preserve large numbers and identifiers in JSON: JavaScript safe-integer limits, parsing precision and safe identifier representations.|
